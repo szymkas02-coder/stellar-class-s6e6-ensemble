@@ -1,0 +1,16 @@
+# Core pipeline (CPU — runs the GBDTs, classical models, CV, and the logreg blend locally)
+numpy
+pandas
+scikit-learn
+xgboost
+lightgbm
+catboost
+optuna           # hyper-parameter tuning (single-split objective)
+
+# Neural-net models (models/train_{mlp,tabm,ftt,cnn1d,realmlp,tabnet,pytorch_tabular}.py)
+# run on Kaggle GPU kernels — install only if training nets locally:
+#   torch
+#   pytabkit          # RealMLP
+#   pytorch-tabular   # GANDALF / NODE / etc.
+#   pytorch-tabnet
+#   tabm

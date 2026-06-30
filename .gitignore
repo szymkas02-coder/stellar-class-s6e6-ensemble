@@ -1,0 +1,32 @@
+# ── Python ─────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# ── Competition data (Kaggle ToS — do NOT redistribute) ──
+data/
+
+# ── Prediction matrices (2.7 GB; regenerable, hosted on Kaggle) ──
+oof/
+kaggle_oof_dataset/
+subs/*.csv
+!subs/submission_FINAL_*.csv
+
+# ── Kaggle workspace-dataset staging (a duplicate mirror of src/ + models/) ──
+kaggle_dataset/
+
+# ── Third-party notebooks downloaded for study (others' code — reference by URL, don't republish) ──
+kaggle_run/public_refs/**/*.ipynb
+kaggle_run/public_refs/**/*.py
+kaggle_run/public_refs/**/*.txt
+# (PUBLIC_OOF_CATALOG.md and DEOTTE_ANALYSIS.md are OUR OWN notes — kept)
+
+# ── Generated kernel launcher folders (regenerable via kaggle_run/launch.py) ──
+kaggle_run/kernels/
+
+# ── Agent / editor / OS cruft ─────────────────────────────
+.claude/
+.DS_Store
+Thumbs.db
+*.swp

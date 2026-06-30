@@ -1,0 +1,5 @@
+# Normalize line endings: treat as text, store LF in the repo, check out native on Windows.
+* text=auto eol=lf
+*.png binary
+*.html -text
+*.ipynb -text
